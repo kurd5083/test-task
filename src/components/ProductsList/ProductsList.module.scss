@@ -1,0 +1,10 @@
+.productsList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  justify-items: center;
+  gap: 40px 20px;
+
+  @media (width <= 576px) {
+    gap: 20px;
+  }
+}

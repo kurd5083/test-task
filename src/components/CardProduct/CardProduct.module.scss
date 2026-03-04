@@ -1,0 +1,105 @@
+.productCardContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 16px 16px 0;
+  border-radius: 20px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  box-shadow: 0 0 20px 0 #00000038;
+  overflow: hidden;
+
+  .productCardImg {
+    object-fit: contain;
+  }
+
+  .priceDiscount {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    padding: 8px 16px;
+    border-radius: 40px;
+    background: linear-gradient(145deg, #af0e41, #d43f6e);
+    color: #ffffff;
+    font-weight: 700;
+    line-height: 1;
+
+    @media (width <= 576px) {
+      top: 12px;
+      right: 12px;
+      padding: 6px 12px;
+      font-size: 16px;
+    }
+  }
+
+  .productCardContent {
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    padding: 8px 8px 24px;
+    gap: 16px;
+
+    .productCardName {
+      display: -webkit-box;
+      font-size: 24px;
+      font-weight: 600;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+
+      @media (width <= 768px) {
+        font-size: 18px;
+      }
+    }
+
+    .productCardCategory {
+      color: #666666;
+      font-size: 14px;
+      text-transform: uppercase;
+
+      @media (width <= 768px) {
+        font-size: 12px;
+      }
+    }
+
+    .productCardContentInfo {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+
+      .productCardContentPrice {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .priceOld {
+        color: #595959;
+        font-size: 16px;
+        text-decoration: line-through;
+      }
+
+      .priceNew {
+        font-size: 28px;
+
+        @media (width <= 576px) {
+          font-size: 22px;
+        }
+      }
+
+      .addCart {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 48px;
+        height: 48px;
+        border: 2px solid #5ab6303d;
+        background-color: #5ab63014;
+      }
+    }
+  }
+}

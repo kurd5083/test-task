@@ -1,0 +1,27 @@
+.footerContainer {
+  background-color: #000000;
+  color: #ffffff;
+
+  .footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 24px 32px;
+    gap: 16px;
+
+    @media (width <= 576px) {
+      padding: 24px 16px;
+    }
+
+    .year {
+      font-size: 14px;
+    }
+
+    .userInfo {
+      font-size: 14px;
+      font-weight: 500;
+    }
+  }
+}
