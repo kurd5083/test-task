@@ -24,13 +24,15 @@
 git clone git@github.com:kurd5083/test-task.git
 ```
 
-#### 2. Собрать Docker-образ
+#### 2. Открыть папку test-task в редакторе кода
+
+#### 3. Собрать Docker-образ
 
 ```bash
 docker build -t test-task-app .
 ```
 
-#### 3. Запустить контейнер
+#### 4. Запустить контейнер
 
 ```bash
 docker run -p 3000:3000 test-task-app
