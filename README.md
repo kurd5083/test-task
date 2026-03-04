@@ -21,8 +21,7 @@
 
 #### 1. Клонировать репозиторий
 ```bash
-git clone https://github.com/your-username/test-task.git
-cd test-task
+git clone git@github.com:kurd5083/test-task.git
 ```
 
 #### 2. Собрать Docker-образ
